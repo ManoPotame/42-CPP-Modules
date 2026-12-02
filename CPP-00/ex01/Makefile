@@ -6,7 +6,7 @@ SRCS=Contact.cpp main.cpp PhoneBook.cpp \
 VPATH=src
 OBJS=$(SRCS:.cpp=.o)
 
-NAME=phonebook
+NAME=MyAwesomePhoneBook
 
 all: $(NAME)
 
