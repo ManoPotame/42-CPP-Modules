@@ -1,9 +1,9 @@
+
 CC=c++
-CFLAGS=-Wall -Wextra -Werror -std=c++98 -Iinc
+CFLAGS=-Wall -Wextra -Werror -std=c++98
 
-SRCS=Contact.cpp main.cpp PhoneBook.cpp \
+SRCS=main.cpp Contact.cpp PhoneBook.cpp
 
-VPATH=src
 OBJS=$(SRCS:.cpp=.o)
 
 NAME=MyAwesomePhoneBook
