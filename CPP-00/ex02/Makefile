@@ -5,7 +5,7 @@ SRCS=tests.cpp Account.cpp
 
 OBJS=$(SRCS:.cpp=.o)
 
-NAME=job
+NAME=TheJobOfYourDreams
 
 all: $(NAME)
 
