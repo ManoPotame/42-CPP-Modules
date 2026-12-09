@@ -5,7 +5,7 @@ SRCS=Zombie.cpp zombieHorde.cpp main.cpp
 
 OBJS=$(SRCS:.cpp=.o)
 
-NAME=BraiiiiiiinnnzzzZ
+NAME=MoarBrainz
 
 all: $(NAME)
 
