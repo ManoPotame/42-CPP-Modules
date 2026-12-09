@@ -15,6 +15,19 @@ ClapTrap::~ClapTrap()
 	std::cout << "Destructor called" << std::endl;
 }
 
+ClapTrap& ClapTrap::operator=(const ClapTrap &input)
+{
+	if (this != &input)
+	{
+		_name = input._name;
+		_hitPoints = input._hitPoints;
+		_energyPoints = input._energyPoints;
+		_attackDamages = input._attackDamages;
+	}
+	std::cout << "ClapTrap " << input._name << " copy assignment operator called" << std::endl;
+	return (*this);
+}
+
 void	ClapTrap::attack(const std::string& target)
 {
 	std::cout << _name;

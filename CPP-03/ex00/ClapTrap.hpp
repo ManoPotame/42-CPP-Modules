@@ -10,6 +10,7 @@ private:
 public:
 	ClapTrap(std::string appelation);
 	ClapTrap(ClapTrap& other);
+	ClapTrap&	operator=(const ClapTrap& input);
 	~ClapTrap();
 	void	attack(const std::string& target);
 	void	takeDamage(unsigned int amount);

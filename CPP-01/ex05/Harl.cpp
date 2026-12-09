@@ -3,7 +3,7 @@
 void	Harl::complain(std::string level)
 {
 	const T_PointFunc	tab[4] = {{"DEBUG", &Harl::debug}, {"INFO", &Harl::info}, {"WARNING", &Harl::warning}, {"ERROR", &Harl::error}};
-	for(int i = 0; i < 3; i++)
+	for(int i = 0; i < 4; ++i)
 	{
 		if (level == tab[i].level)
 			(this->*tab[i].levelFunc)();
@@ -18,7 +18,6 @@ void	Harl::debug(void)
 void	Harl::info(void)
 {
 	std::cout << "I cannot believe adding extra bacon costs more money. You didn’t put enough bacon in my burger! If you did, I wouldn’t be asking for more!" << std::endl;
-
 }
 
 void	Harl::warning(void)

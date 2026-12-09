@@ -10,8 +10,7 @@
 HumanA::HumanA(std::string input, Weapon& type):_name(input), _weapon(type){} //Initialisation de liste.
 
 HumanA::~HumanA()
-{
-}
+{}
 
 void	HumanA::attack()
 {

@@ -8,7 +8,7 @@ class Harl
 		void		info(void);
 		void		warning(void);
 		void		error(void);
-		void	complain(std::string level);
+		void		complain(std::string level);
 };
 
 typedef struct PointFunc

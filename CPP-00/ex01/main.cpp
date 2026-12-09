@@ -12,11 +12,7 @@ int	main(void)
 		std::cout << "Please, enter a command: " << std::endl;
 		std::getline(std::cin, command);
 		if (command == "ADD")
-		{
 			phone_book.setContact();
-			// Ajouter command a l'objet contact
-
-		}
 		if (command == "SEARCH")
 		{
 			phone_book.displayContact();

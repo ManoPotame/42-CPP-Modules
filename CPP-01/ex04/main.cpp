@@ -4,39 +4,34 @@
 int	main(int ac, char **av)
 {
 	std::string	filename;
-	std::string	s1;
-	std::string	s2;
+	std::string	toReplace;
+	std::string	replaceWith;
 	std::string	buf;
 
 	if (ac < 4)
 		return 1;
 	filename = av[1];
-	s1 = av[2];
-	s2 = av[3];
-	std::ifstream inputStream(filename);
+	toReplace = av[2];
+	replaceWith = av[3];
+	std::ifstream inputStream(filename.c_str());
 	if (!inputStream.is_open())
 	{
-		std::cerr << "Cannot open the filename !";
+		std::cerr << "Cannot open the file !";
 		return 1;
 	}
-	std::ofstream repFile (filename+".replace");
+	std::ofstream repFile ((filename+".replace").c_str());
 	if (!repFile)
 		return 1;
 	while (std::getline(inputStream, buf))
 	{
-		// if (s1[0] == s2[0]) //TODO this condition cannot work...
-		// 	repFile << buf << std::endl;
-		//else
+		size_t i = buf.find(toReplace);
+		while (i != std::string::npos)
 		{
-			size_t i = buf.find(s1);
-			while (i != std::string::npos)
-			{
-				buf.erase(i, s1.length());
-				buf.insert(i, s2);
-				i = buf.find(s1);
-			}
-			repFile << buf << std::endl;
+			buf.erase(i, toReplace.length());
+			buf.insert(i, replaceWith);
+			i = buf.find(toReplace, i + replaceWith.length());
 		}
+		repFile << buf << std::endl;
 	}
 	return 0;
 }
