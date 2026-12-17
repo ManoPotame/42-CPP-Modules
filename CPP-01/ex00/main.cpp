@@ -3,9 +3,8 @@
 int	main()
 {
 	Zombie	*zombie;
-	std::string	name = "Foo";
-	zombie = newZombie(name);
+	zombie = newZombie("Foo");
 	zombie->announce();
 	delete zombie;
-	randomChump(name);
+	randomChump("Bar");
 }

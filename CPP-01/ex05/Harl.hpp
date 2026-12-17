@@ -11,8 +11,8 @@ class Harl
 		void		complain(std::string level);
 };
 
-typedef struct PointFunc
+typedef struct s_pointFunc
 {
 	std::string	level;
 	void(Harl::*levelFunc)(void);
-}	T_PointFunc;
+}	t_pointFunc;

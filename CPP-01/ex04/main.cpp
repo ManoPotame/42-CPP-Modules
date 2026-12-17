@@ -8,11 +8,13 @@ int	main(int ac, char **av)
 	std::string	replaceWith;
 	std::string	buf;
 
-	if (ac < 4)
+	if (ac != 4)
 		return 1;
 	filename = av[1];
 	toReplace = av[2];
 	replaceWith = av[3];
+	if (toReplace.empty() || filename.empty())
+		return 1;
 	std::ifstream inputStream(filename.c_str());
 	if (!inputStream.is_open())
 	{
@@ -21,7 +23,10 @@ int	main(int ac, char **av)
 	}
 	std::ofstream repFile ((filename+".replace").c_str());
 	if (!repFile)
+	{
+		inputStream.close();
 		return 1;
+	}
 	while (std::getline(inputStream, buf))
 	{
 		size_t i = buf.find(toReplace);
@@ -33,5 +38,6 @@ int	main(int ac, char **av)
 		}
 		repFile << buf << std::endl;
 	}
+	inputStream.close();
 	return 0;
 }

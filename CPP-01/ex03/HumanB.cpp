@@ -15,5 +15,8 @@ void	HumanB::attack()
 {
 	std::cout << _name;
 	std::cout << " attacks with their ";
-	std::cout << _weapon->getType() << std::endl;
+	if (_weapon)
+		std::cout << _weapon->getType() << std::endl;
+	else
+		std::cout << "fists" << std::endl;
 }

@@ -2,7 +2,10 @@
 
 void	Harl::complain(std::string level)
 {
-	const T_PointFunc	tab[4] = {{"DEBUG", &Harl::debug}, {"INFO", &Harl::info}, {"WARNING", &Harl::warning}, {"ERROR", &Harl::error}};
+	const t_pointFunc	tab[4] = {{"DEBUG", &Harl::debug},
+								{"INFO", &Harl::info},
+								{"WARNING", &Harl::warning},
+								{"ERROR", &Harl::error}};
 	for(int i = 0; i < 4; ++i)
 	{
 		if (level == tab[i].level)
