@@ -3,6 +3,9 @@
 
 class Fixed
 {
+	private:
+			int					_fixed;
+			static const int	_fractBits;
 	public:
 
 		Fixed();
@@ -15,10 +18,7 @@ class Fixed
 		void		setRawBits( int const raw );
 		float		toFloat() const;
 		int			toInt() const;
-	private:
-			int					_fixed;
-			static const int	_fractBits;
-
 };
-	std::ostream&	operator<<(std::ostream& os, const Fixed& fixed);
+
+std::ostream&	operator<<(std::ostream& os, const Fixed& fixed);
 

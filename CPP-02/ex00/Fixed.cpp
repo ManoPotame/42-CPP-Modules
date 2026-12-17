@@ -1,20 +1,23 @@
 #include "Fixed.hpp"
 
+const int Fixed::_fractBits = 8;
+
 Fixed::Fixed(): _fixed(0)
 {
 	std::cout<< "Default constructor called" << std::endl;
 }
 
-Fixed::Fixed(const Fixed& input):_fixed(input.getRawBits())
+Fixed::Fixed(const Fixed& input)
 {
 	std::cout<< "Copy constructor called" << std::endl;
+	*this = input;
 }
 
-Fixed&	Fixed::operator=(const Fixed& value)
+Fixed&	Fixed::operator=(const Fixed& input)
 {
-	if (&value != this)
-		this->_fixed = getRawBits();
-	std::cout << "Copy assignment called" << std::endl;
+	std::cout << "Copy assignment operator called" << std::endl;
+	if (&input != this)
+		this->_fixed = input.getRawBits();
 	return (*this);
 }
 
