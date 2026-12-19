@@ -8,12 +8,12 @@ ClapTrap::ClapTrap(std::string appelation):_name(appelation), _hitPoints(10), _e
 ClapTrap::ClapTrap(ClapTrap& other)
 {
 	*this = other;
-	std::cout << "Copy constructor called" << std::endl;
+	std::cout << "Copy constructor ClapTrap called" << std::endl;
 }
 
 ClapTrap::~ClapTrap()
 {
-	std::cout << "Destructor called" << std::endl;
+	std::cout << "Destructor ClapTrap called" << std::endl;
 }
 
 ClapTrap& ClapTrap::operator=(const ClapTrap &input)
