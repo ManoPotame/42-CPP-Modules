@@ -40,7 +40,7 @@ void	ScavTrap::attack(const std::string& target)
 	}
 	else if (_energyPoints < 1)
 	{
-		std::cout << _name << " is out of batterie, he cannot attack" << target;
+		std::cout << _name << " is out of battery, he cannot attack" << target;
 			std::cout << "." << std::endl;
 	}
 	else
