@@ -1,7 +1,10 @@
 #include "FragTrap.hpp"
 
-FragTrap::FragTrap(std::string appelation): ClapTrap(appelation, 100, 100, 30)
+FragTrap::FragTrap(std::string appelation): ClapTrap(appelation)
 {
+	_hitPoints = 100;
+	_energyPoints = 100;
+	_attackDamages = 30;
 	std::cout << "Constructor FragTrap called." << std::endl;
 }
 
@@ -39,7 +42,7 @@ void	FragTrap::attack(const std::string& target)
 	}
 	else if (_energyPoints < 1)
 	{
-		std::cout << _name << " is out of batterie, he cannot attack" << target;
+		std::cout << _name << " is out of battery, he cannot attack" << target;
 			std::cout << "." << std::endl;
 	}
 	else

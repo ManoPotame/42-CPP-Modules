@@ -9,7 +9,7 @@ protected:
 	int	_energyPoints;
 	int _attackDamages;
 public:
-	ClapTrap(std::string appelation, int hp, int ep, int ad);
+	ClapTrap(std::string appelation);
 	ClapTrap(ClapTrap& other);
 	ClapTrap&	operator=(const ClapTrap& input);
 	~ClapTrap();

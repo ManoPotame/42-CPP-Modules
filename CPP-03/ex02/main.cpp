@@ -3,7 +3,7 @@
 
 int main()
 {
-	ClapTrap c("Clap", 10, 10, 0);
+	ClapTrap c("Clap");
 	ScavTrap s("Scav");
 	FragTrap f("Frag");
 
