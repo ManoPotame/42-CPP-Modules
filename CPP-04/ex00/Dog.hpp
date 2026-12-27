@@ -3,12 +3,10 @@
 
 class Dog: public Animal
 {
-private:
-	std::string	_type;
-public:
-	Dog();
-	Dog& operator=(const Dog &input);
-	void makeSound() const;
-	Dog(Dog& other);
-	~Dog();
+	public:
+		Dog();
+		Dog(Dog& other);
+		Dog& operator=(const Dog &input);
+		~Dog();
+		void makeSound() const;
 };

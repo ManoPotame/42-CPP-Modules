@@ -3,13 +3,11 @@
 
 class Cat: public Animal
 {
-private:
-	std::string	_sound;
-public:
-	Cat();
-	Cat(Cat &other);
-	Cat& operator=(const Cat &input);
-	void	makeSound() const;
-	~Cat();
+	public:
+		Cat();
+		Cat(Cat &other);
+		Cat& operator=(const Cat &input);
+		~Cat();
+		void	makeSound() const;
 };
 
