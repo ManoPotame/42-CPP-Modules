@@ -38,7 +38,7 @@ std::string WrongAnimal::getType() const
 	return (_type);
 }
 
-/********************************** OTHER *************************************/
+/****************************** MEMBER FUNCTION *******************************/
 void	WrongAnimal::makeSound() const
 {
 	std::cout << "Wrong Animal sound..." << std::endl;

@@ -33,7 +33,7 @@ std::string WrongCat::getType() const
 	return (_type);
 }
 
-/********************************** OTHER *************************************/
+/****************************** MEMBER FUNCTION *******************************/
 void WrongCat::makeSound() const
 {
 	std::cout << "Fake Cat Sound" << std::endl;

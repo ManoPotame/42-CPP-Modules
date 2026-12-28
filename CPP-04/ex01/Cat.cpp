@@ -42,7 +42,7 @@ Brain&	Cat::getBrain() const
 	return (*_brain);
 }
 
-/********************************** OTHER *************************************/
+/****************************** MEMBER FUNCTION *******************************/
 void	Cat::makeSound() const
 {
 	std::cout << "miew miew !" << std::endl;

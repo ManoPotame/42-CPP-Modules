@@ -5,7 +5,7 @@ SRCS=main.cpp Animal.cpp Brain.cpp Dog.cpp Cat.cpp WrongAnimal.cpp WrongCat.cpp 
 
 OBJS=$(SRCS:.cpp=.o)
 
-NAME=IDontWantToSetTheWorldOnFire
+NAME=AbstractClass
 
 all: $(NAME)
 

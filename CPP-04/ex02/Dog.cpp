@@ -42,7 +42,7 @@ Brain&	Dog::getBrain() const
 	return (*_brain);
 }
 
-/********************************** OTHER *************************************/
+/****************************** MEMBER FUNCTION *******************************/
 void Dog::makeSound() const
 {
 	std::cout << "Bark Bark !" << std::endl;
