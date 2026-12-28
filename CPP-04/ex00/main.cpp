@@ -7,9 +7,12 @@
 int main()
 {
 	const Animal* animal = new Animal();
-	const Animal* dog = new Dog();
+	Animal* dog = new Dog();
+	Animal *doggy;
 	const Animal* cat = new Cat();
 
+	doggy = dog;
+	std::cout << doggy->getType() << std::endl;
 	std::cout << animal->getType() << ": ";
 	animal->makeSound();
 

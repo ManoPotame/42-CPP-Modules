@@ -1,5 +1,6 @@
 #include "WrongCat.hpp"
 
+/****************************** CANONICAL FORM ********************************/
 WrongCat::WrongCat(): WrongAnimal("Not a Cat")
 {
 	std::cout << "WrongCat: Constructor called" << std::endl;
@@ -26,11 +27,13 @@ WrongCat& WrongCat::operator=(const WrongCat& input)
 	return (*this);
 }
 
+/********************************** GET/SET ***********************************/
 std::string WrongCat::getType() const
 {
 	return (_type);
 }
 
+/********************************** OTHER *************************************/
 void WrongCat::makeSound() const
 {
 	std::cout << "Fake Cat Sound" << std::endl;

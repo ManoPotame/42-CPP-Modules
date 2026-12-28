@@ -1,5 +1,6 @@
 #include "Animal.hpp"
 
+/****************************** CANONICAL FORM ********************************/
 Animal::Animal(): _type("Animal type")
 {
 	std::cout << "Animal constructor called" << std::endl;
@@ -26,6 +27,7 @@ Animal& Animal::operator=(const Animal& input)
 	return (*this);
 }
 
+/********************************** GET/SET ***********************************/
 std::string	Animal::getType() const
 {
 	return (_type);

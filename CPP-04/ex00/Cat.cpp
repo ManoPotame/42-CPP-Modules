@@ -1,5 +1,6 @@
 #include "Cat.hpp"
 
+/****************************** CANONICAL FORM ********************************/
 Cat::Cat(): Animal("Cat")
 {
 	std::cout << "Cat constructor called" << std::endl;
@@ -21,12 +22,14 @@ Cat& Cat::operator=(const Cat &input)
 	return (*this);
 }
 
+Cat::~Cat()
+{
+	std::cout << "Cat class destructor called" << std::endl;
+}
+
+/********************************** OTHER *************************************/
 void	Cat::makeSound() const
 {
 	std::cout << "miew miew !" << std::endl;
 }
 
-Cat::~Cat()
-{
-	std::cout << "Cat class destructor called" << std::endl;
-}
